@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 46" width="210" height="46" role="img" aria-label="Luminum Studios">
+  <!-- Mark: stylized spark/star -->
+  <g transform="translate(20 23)">
+    <polygon points="0,-15 3,-4.2 14,-4.2 5.2,2.6 8.6,13 0,6.6 -8.6,13 -5.2,2.6 -14,-4.2 -3,-4.2" fill="#FFA0BC"/>
+    <circle cx="0" cy="0" r="4.2" fill="#1681B5"/>
+    <circle cx="0" cy="0" r="1.8" fill="#FFFFE8"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="44" y="24" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="21" letter-spacing="0.5" fill="#111111">Luminum</text>
+  <text x="45" y="38" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-weight="600" font-size="8.2" letter-spacing="3" fill="#111111">STUDIOS</text>
+</svg>

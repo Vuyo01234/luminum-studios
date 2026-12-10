@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mockups — Luminum Studios. A showcase of brand and product mockups." />
+  <title>Mockups — Luminum Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="page page--mockups">
+    <header class="site-header" id="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Luminum Studios home">
+          <img class="brand-logo" src="images/logo/logo.svg" alt="Luminum Studios" width="210" height="46" />
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="about.html">About Us</a></li>
+            <li><a class="nav-link" href="services.html">Services</a></li>
+            <li><a class="nav-link" href="team.html">Team</a></li>
+            <li><a class="nav-link" href="process.html">Mission and Vision</a></li>
+            <li><a class="nav-link is-active" href="mockups.html" aria-current="page">Mockups</a></li>
+          </ul>
+          <a class="btn-pill nav-cta" href="contact.html"><span>Let&rsquo;s create</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section mockups-section" aria-label="Mockups">
+      <div class="section-inner mockups-inner">
+        <div class="section-heading mockups-heading">
+          <p class="section-label"><span class="label-line" aria-hidden="true"></span>Our work in the wild</p>
+          <h1 class="section-title">Mockups</h1>
+          <p class="section-intro mockups-intro">A glimpse of how Luminum Studios brings brands to life &mdash; from digital to physical touchpoints.</p>
+        </div>
+
+        <div class="mockups-viewer" id="mockups-viewer">
+          <div class="mockups-toolbar">
+            <div class="mockups-categories" aria-label="Mockup categories">
+              <button class="category-btn is-active" type="button" data-category="items" aria-pressed="true">Items</button>
+              <button class="category-btn" type="button" data-category="social" aria-pressed="false">Social Media</button>
+            </div>
+            <p class="mockups-count" id="mockups-count" aria-live="polite"></p>
+          </div>
+
+          <div class="slideshow" aria-label="Mockup slideshow">
+            <button class="slide-nav slide-nav-prev" id="slide-prev" type="button" aria-label="Previous mockup">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M19 12H5M11 7l-6 5 6 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <figure class="slide-figure">
+              <div class="slide-media">
+                <img id="slide-image" class="slide-image" src="images/mockups/items/tshirt%20white.png" alt="Luminum Studios branded white t-shirt mockup" />
+              </div>
+              <figcaption class="slide-caption" id="slide-caption">T-shirt &mdash; White</figcaption>
+            </figure>
+
+            <button class="slide-nav slide-nav-next" id="slide-next" type="button" aria-label="Next mockup">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 7l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="slide-dots" id="slide-dots" aria-label="Slide position"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
